@@ -1,0 +1,188 @@
+{
+  "format": "A4",
+  "shape": "classic",
+  "fonts": {
+    "heading": "ibm-plex-serif",
+    "body": "ibm-plex-sans"
+  },
+  "paperPrint": true,
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "paper": "#fff3d6",
+  "colors": {
+    "ink": "#172345",
+    "accent": "#a42b17"
+  },
+  "title": "Small hours",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "FIELD NOTES    /    01",
+          "y": 0,
+          "h": 1,
+          "align": "left"
+        },
+        {
+          "type": "heading",
+          "text": "Small\nhours",
+          "y": 1,
+          "h": 3,
+          "align": "left",
+          "size": "XL",
+          "color": "accent"
+        },
+        {
+          "type": "divider",
+          "style": "line",
+          "y": 4
+        },
+        {
+          "type": "text",
+          "text": "Six minutes before dawn",
+          "y": 5,
+          "h": 1,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "05.54",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "A key turns in the lock below. The street is still black.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "05.55",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "A van noses into the alley and wakes the pigeons.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "05.56",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "The bakery fan starts. Warm air stirs the paper on the kerb.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "05.57",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Across the road a kitchen window turns yellow.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "05.58",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "The first bus stops for a woman carrying flowers.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "05.59",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "A strip of sky appears between the roofs. The clock goes quiet.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tomorrow, listen from a different window.",
+          "y": 0,
+          "h": 2,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

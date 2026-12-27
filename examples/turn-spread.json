@@ -1,0 +1,264 @@
+{
+  "paper": "#ffffff",
+  "colors": {
+    "ink": "#152d50",
+    "accent": "#ae3924",
+    "meta": "#152d50"
+  },
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "format": "A4",
+  "shape": "classic",
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "title": "PULSE",
+  "pages": [
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 2,
+          "text": "PULSE",
+          "size": "XL",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 4,
+          "w": 4,
+          "h": 2,
+          "text": "A rhythm game for two hands"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "WARM UP",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "Tap once with your left hand. Answer with your right."
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "TURN",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "Open the next spread. Turn the whole zine a quarter turn clockwise. Read from the top down."
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "01 / FIND THE BEAT",
+          "orientation": "vertical",
+          "align": "left",
+          "valign": "middle",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "image",
+          "asset": "chart",
+          "x": 1,
+          "y": 0,
+          "w": 3,
+          "h": 6,
+          "rot": 270,
+          "filter": "color",
+          "zoom": 1,
+          "px": 0.5,
+          "py": 0.5
+        },
+        {
+          "type": "heading",
+          "x": 4,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "02 / PLAY A ROW",
+          "orientation": "vertical",
+          "align": "left",
+          "valign": "middle",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 5,
+          "y": 0,
+          "w": 2,
+          "h": 6,
+          "text": "Start with the small blue dot at the top left. Tap once per circle, moving to the right. The larger the dot, the louder the tap.",
+          "orientation": "vertical",
+          "align": "left",
+          "valign": "middle",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 7,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "Turn the zine upright again before turning the page.",
+          "orientation": "vertical",
+          "align": "left",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": []
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "SWAP",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "Trade hands. Play the same row again."
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "ECHO",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "Ask a friend to play a row. Can you find it by ear?"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "PULSE",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "Eight beats, four rows."
+        }
+      ]
+    }
+  ],
+  "images": {
+    "chart": "signal.png"
+  },
+  "spreadGrid": {
+    "3": true
+  }
+}

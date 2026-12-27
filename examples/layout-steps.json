@@ -1,0 +1,234 @@
+{
+  "title": "Make a mini zine",
+  "format": "A4",
+  "shape": "classic",
+  "paper": "#ffffff",
+  "paperPrint": false,
+  "colors": {
+    "ink": "#152d50",
+    "accent": "#ae253e",
+    "meta": "#152d50"
+  },
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "pages": [
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 3,
+          "text": "Make a\nmini zine",
+          "align": "left",
+          "size": "XL",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 3,
+          "h": 2,
+          "text": "One sheet, one cut, eight pages.",
+          "align": "left",
+          "size": "large"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Fold a sheet",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 5,
+          "text": "1. Fold **twice** across the long edge to make four equal panels.\n2) Open it. Fold in half lengthwise.\n3. Open it again.\n\n□ Check for *eight* panels.\n□ Keep the **outer** panels intact.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "One cut",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "text": "Cut along the long central crease through the two middle panels only. Leave the end panels joined.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Push",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "text": "Fold lengthwise. Push both ends towards the centre until the slit opens into a diamond.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Wrap",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "text": "Bring the four arms together. Wrap the cover around the stack.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Check",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 5,
+          "text": "□ Count eight pages.\n□ Number them in pencil.\n□ Unfold the sheet to see the print order.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Before printing",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "text": "▪ Match the sheet size.\n▪ Print at actual size.\n▪ Try one copy first.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 2,
+          "text": "✦ Share a copy.",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

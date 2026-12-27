@@ -1,0 +1,183 @@
+{
+  "format": "A4",
+  "shape": "classic",
+  "fonts": {
+    "heading": "zine-scriptorium",
+    "body": "pt-serif"
+  },
+  "paperPrint": true,
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "lang": "ru",
+  "images": {
+    "scene": "sample:hills"
+  },
+  "joinCovers": true,
+  "spreadBg": {
+    "7": {
+      "asset": "scene",
+      "zoom": 1,
+      "px": 0.5,
+      "py": 0.5,
+      "fade": 0.48,
+      "filter": "color"
+    }
+  },
+  "paper": "#fffbea",
+  "colors": {
+    "ink": "#101e20"
+  },
+  "title": "Холмы",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Холмы",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "XL",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Восток",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Пока солнце низко, холмы кажутся одной тёмной стеной.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Тропа",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "За первым поворотом между ними открывается узкая долина.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Ветер",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "На гребне трава ложится волнами. Внизу всё тихо.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Тень",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Облако проходит над склоном. На минуту исчезает тропа.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Вершина",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Отсюда видна крыша дома, откуда мы вышли утром.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Запад",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "На обратном пути холмы снова сливаются в одну линию.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Разверните обложку, чтобы увидеть весь склон.",
+          "y": 0,
+          "h": 2,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

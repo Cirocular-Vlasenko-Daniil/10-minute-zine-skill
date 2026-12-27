@@ -1,0 +1,195 @@
+{
+  "title": "Intervals",
+  "pages": [
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 2,
+          "text": "Intervals"
+        },
+        {
+          "type": "divider",
+          "x": 1,
+          "y": 2,
+          "w": 1,
+          "h": 1,
+          "style": "three",
+          "color": "accent"
+        },
+        {
+          "type": "divider",
+          "x": 0,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "style": "three",
+          "color": "accent"
+        },
+        {
+          "type": "divider",
+          "x": 1,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "style": "three",
+          "color": "accent"
+        },
+        {
+          "type": "divider",
+          "x": 2,
+          "y": 3,
+          "w": 1,
+          "h": 1,
+          "style": "three",
+          "color": "accent"
+        },
+        {
+          "type": "divider",
+          "x": 1,
+          "y": 4,
+          "w": 1,
+          "h": 1,
+          "style": "three",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 2,
+          "text": "Before the bell, listen for footsteps."
+        },
+        {
+          "type": "divider",
+          "x": 0,
+          "y": 2,
+          "w": 3,
+          "h": 1,
+          "style": "line",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 3,
+          "h": 2,
+          "text": "After the bell, listen for the echo."
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "Count five breaths."
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "Wait for a footstep."
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "Listen for a second voice."
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "Watch the shadows move."
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "How long did the echo last?"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "Intervals"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+id,function,adapter_scenario,editor_ui,observed_scope,remaining_acceptance_example
+START.01,Create a sheet,EXERCISED,UNVERIFIED,studio A4 with eight panels,Create A4 classic and count eight pages.
+START.02,Create a booklet,EXERCISED,UNVERIFIED,matrix A5 creation,Create A5 and check the booklet label.
+START.03,Resume a draft,EXERCISED,HANDLER,proof second tab checks block IDs and asset keys in temporary profile,"Add text, let it save, reopen the same browser profile."
+START.04,Load an example,EXERCISED,UNVERIFIED,matrix English and Russian fixtures with room reserved for credit,Switch to English and open Sample in a clean profile.
+START.05,Open an edition copy,PARTIAL,HANDLER,"matrix local guide only, no remote catalogue",Reopen the same edition and compare the regular draft.
+START.06,Set the project title,EXERCISED,UNVERIFIED,studio title saved in .zine,Set Week and inspect the footer and download name.
+START.07,Change UI language,EXERCISED,UNVERIFIED,matrix English and Russian language selection,Toggle EN to RU and verify the heading stays unchanged.
+START.08,Install and use offline,OUTSIDE,UNVERIFIED,PWA installation excluded from private profile,"After a permitted install, reopen offline and verify fonts."
+VIEW.01,Inspect imposition,EXERCISED,UNVERIFIED,workbench sheet view,Open Sheet and click the cover slot.
+VIEW.02,Navigate spreads,PARTIAL,UNVERIFIED,workbench page 4 focus,"Move from cover to pages 2 and 3, then select B."
+VIEW.03,Zoom and pan the canvas,PARTIAL,UNVERIFIED,workbench zoom 1.25 and horizontal offset,Zoom to 2× and return to 1× without resizing blocks.
+VIEW.04,Touch inspector,PARTIAL,UNVERIFIED,media emulated 390 x 844 touch viewport,Select a dithered photo and open Color.
+VIEW.05,Undo and redo,EXERCISED,HANDLER,proof editor history buttons and text assertions,"Move a block, undo, then redo."
+SHEET.01,Select paper,EXERCISED,UNVERIFIED,"studio A4, matrix Letter and A3",Select Letter and compare line wraps with A4.
+SHEET.02,Make square panels,EXERCISED,UNVERIFIED,matrix square grid and square poster,A4 gives 74.25 mm squares and a 297×148.5 mm working area.
+SHEET.03,Select side types,EXERCISED,UNVERIFIED,"matrix front poster, second zine and blank reverse",Choose a second zine on B and check its eight pages.
+SHEET.04,Put a poster on the reverse,EXERCISED,UNVERIFIED,studio landscape side B,A4 with a map on B should produce two PDF faces.
+SHEET.05,Orient a poster,EXERCISED,UNVERIFIED,studio landscape and matrix portrait,Choose landscape on B and check 297×210 mm for classic A4.
+BOOK.01,Select finished booklet size,EXERCISED,UNVERIFIED,matrix all six finished sizes,Select A6 and inspect two spreads per physical face.
+BOOK.02,Adjust page count,EXERCISED,UNVERIFIED,"matrix 8 to 12 pages, 64 pages and rejection of 10","Grow 8 to 12, verify both covers and inspect every spread."
+BOOK.03,Set paper stock and creep,EXERCISED,UNVERIFIED,"matrix 100 gsm imposition, no physical creep proof",12 pages on 100 gsm give 0.36 mm center shift.
+BOOK.04,Reserve binding space,EXERCISED,UNVERIFIED,matrix fixed 5 mm and default automatic gutter,Set +5 mm and compare page 2 to front cover.
+GRID.01,Classic page grid,EXERCISED,UNVERIFIED,workbench 4 x 6,Choose 4×6 and verify 24 cells.
+GRID.02,Square grid,EXERCISED,UNVERIFIED,square grid 5 x 5,Choose 5×5 on a square cover.
+GRID.03,Poster grid,EXERCISED,UNVERIFIED,poster grid 6 x 8,Select 6×8 for a reverse poster.
+GRID.04,Booklet grid,EXERCISED,UNVERIFIED,booklet resize 6 x 12,Use 6×12 on A5 and inspect small text.
+GRID.05,Change grid and apply across pages,EXERCISED,UNVERIFIED,workbench 3 x 4 and gridAll,Switch one page to 3×4 and inspect failures after applying to all.
+GRID.06,Join or separate covers,PARTIAL,UNVERIFIED,workbench joinCovers,Join page 8 and page 1 to align a wraparound background.
+GRID.07,Share a spread grid,PARTIAL,UNVERIFIED,matrix A3 join and split on pages 2 and 3,"Join 2–3, place a photo across the spine, save before splitting."
+GRID.08,Check block budget,EXERCISED,UNVERIFIED,budget rejects seventh block on classic grid,Default classic reaches six blocks even with empty cells.
+GRID.09,Clear the work area,EXERCISED,UNVERIFIED,workbench clearPage then undo,Clear a page with two blocks and undo.
+EDIT.01,Insert a block,EXERCISED,UNVERIFIED,workbench 2 x 2 quote,Draw a 2×2 rectangle and add a quote.
+EDIT.02,Move or nudge,EXERCISED,UNVERIFIED,workbench move quote to page 3,Move a heading to page 3 via its thumbnail.
+EDIT.03,Resize,EXERCISED,UNVERIFIED,workbench widen quote,Widen a text block against the right edge.
+EDIT.04,Extend an edge,EXERCISED,HANDLER,media top extension asserted on cover image,Extend a photo to meet its caption block.
+EDIT.05,Duplicate,EXERCISED,UNVERIFIED,workbench native text duplicate,Duplicate a small field into empty rows.
+EDIT.06,Delete or deselect,EXERCISED,UNVERIFIED,workbench remove then undo and redo,Remove a divider and restore it with Undo.
+EDIT.07,Edit on the page,PARTIAL,HANDLER,media edit quote byline on page,Move from a quote to its author with Tab.
+EDIT.08,Paste a document,EXERCISED,UNVERIFIED,A3 flow heading and paragraph,"Paste a heading, blank line and paragraph. Check leftover count before saving."
+EDIT.09,Read fit indicators,EXERCISED,UNVERIFIED,matrix overflow rejects long input,Overfill a narrow block and enlarge it until no warning remains.
+STYLE.01,Select ink roles,EXERCISED,UNVERIFIED,styles accent heading,Set accent to #006067 and assign to a heading.
+STYLE.02,Set paper color,EXERCISED,UNVERIFIED,styles omit cream paper fill,Choose cream for preview and omit paper fill when using cream stock.
+STYLE.03,Randomize palette,PARTIAL,UNVERIFIED,palette generation then undo,Generate a palette and check small captions.
+STYLE.04,Choose typefaces,EXERCISED,UNVERIFIED,studio Unbounded and IBM Plex Sans,Use Unbounded headings with IBM Plex Sans text.
+STYLE.05,Set running text,EXERCISED,UNVERIFIED,styles footer with tokens,Use {nn} / {N} on the right.
+STYLE.06,Mirror or suppress running text,EXERCISED,UNVERIFIED,"styles mirror, rule and cover suppression",Turn on Rule and inspect even and odd pages.
+STYLE.07,Reverse type and align vertically,EXERCISED,UNVERIFIED,styles reversed centered heading,Center a reversed title inside a filled block.
+STYLE.08,Rotate type,EXERCISED,UNVERIFIED,styles vertical heading,Use clockwise on a narrow spine label.
+BLOCK.01,Heading · heading,EXERCISED,UNVERIFIED,studio cover heading,Place a centered M section title.
+BLOCK.02,Body · text,EXERCISED,UNVERIFIED,studio body and proof inspector,Set a two-row introduction in body size.
+TEXT.01,Use independent columns,EXERCISED,UNVERIFIED,styles two independent columns,Put separate notes into columns 1 and 2.
+TEXT.02,Align lines,EXERCISED,UNVERIFIED,styles justify,Use left for a caption and justify for a paragraph.
+TEXT.03,Emphasis and line breaks,EXERCISED,UNVERIFIED,styles emphasis and compact hard breaks,Enter **North** followed by a hard break and *East*.
+TEXT.04,Lists and markers,EXERCISED,UNVERIFIED,styles two bullet items,Start 1. Note and press Enter to continue with 2.
+BLOCK.03,Quote · quote,EXERCISED,UNVERIFIED,studio quote and inline author edit,Add a two-column quote with a short attribution.
+BLOCK.04,Table · table,EXERCISED,UNVERIFIED,studio table and styles,Add Name and Count above one data row.
+TABLE.01,Resize data matrix,EXERCISED,UNVERIFIED,studio 1 to 3 weights,Set weights 1 and 3 for a narrow label column.
+TABLE.02,Style headers,EXERCISED,UNVERIFIED,styles centered reverse header,Reverse the top row and center its labels.
+TABLE.03,Draw table rules,EXERCISED,UNVERIFIED,styles dashed rows with closed outline,"Select rows, dashed, closed outline."
+BLOCK.05,Drawing field · field,EXERCISED,UNVERIFIED,studio hex and compact square,Choose hex with 8 rows and 10 columns.
+LINE.01,Scale field and table strokes,EXERCISED,UNVERIFIED,styles L table stroke and studio default grid,Use L on a small printable field.
+BLOCK.06,Divider · divider,EXERCISED,UNVERIFIED,studio squares divider,Put three squares between two notes.
+BLOCK.07,Image · image,EXERCISED,UNVERIFIED,studio color and dither images,Add a 3×3 photo and verify its source before export.
+BLOCK.08,Captioned image · imagecap,EXERCISED,UNVERIFIED,studio grayscale with caption,Use a one-line credit and compare with a four-line caption.
+PHOTO.01,Import a photograph,EXERCISED,UNVERIFIED,"media 4000 x 2000 RGBA fixture becomes 3000 x 1500 PNG, opaque input becomes JPEG",Import a 4000×2000 photo and check for 3000×1500 stored pixels.
+PHOTO.02,Replace or remove,EXERCISED,UNVERIFIED,media remove and replace,Replace a cropped image and check framing again.
+PHOTO.03,Rotate a photograph,EXERCISED,UNVERIFIED,media 180 degrees asserted,Rotate a portrait twice and inspect crop.
+PHOTO.04,Zoom and fit,EXERCISED,UNVERIFIED,media fit zoom below 1 asserted,Fit a wide logo in a square frame and check both ends.
+PHOTO.05,Reposition inside frame,EXERCISED,UNVERIFIED,"media 1.5 zoom, right edge",Zoom to 150% then pan to the right edge.
+PHOTO.06,Choose processing,EXERCISED,UNVERIFIED,"studio color, grayscale and dither",Switch gray to color and inspect the source hues.
+PHOTO.07,Blend or invert,EXERCISED,UNVERIFIED,studio inverted gray and media Multiply background,Try inverted grayscale over a colored background.
+PHOTO.08,Set dither grain,EXERCISED,UNVERIFIED,media 0.2 and poster 0.8 mm,Compare 0.20 and 0.80 mm on the same crop.
+PHOTO.09,Check effective resolution,EXERCISED,UNVERIFIED,media effective DPI list,Zoom a small image and watch for a warning. Reduce the crop or replace source.
+BG.01,Set a page background,EXERCISED,UNVERIFIED,media page 2,Set a page background and clear foreground blocks.
+BG.02,Span both pages,EXERCISED,UNVERIFIED,media shared background on pages 4 and 5,Join covers and upload one full-width background.
+BG.03,Adjust background framing,EXERCISED,UNVERIFIED,media fit and rotate,Set horizontal 0.25 and vertical 0.5 and check the seam.
+BG.04,Blur and lighten,EXERCISED,UNVERIFIED,media blur and fade,Try blur 1.5 mm and fade 70% behind text.
+BLOCK.09,QR code · qr,EXERCISED,UNVERIFIED,studio QR with pixel image,Enter https://example.org and scan a proof.
+QR.01,Place code and caption,PARTIAL,UNVERIFIED,media top center,Center code at top and check caption below.
+QR.02,Embed a picture,PARTIAL,UNVERIFIED,"studio pixel, media center and full","Insert a small mark in pixel mode, then compare with no mark."
+QR.03,Tune picture area and zoom,PARTIAL,UNVERIFIED,media size 0.2 and zoom 1.2,"Set area 20%, fit the mark, check contrast."
+QR.04,Set detail,PARTIAL,UNVERIFIED,media qrver 7,Select 45 and verify print legibility.
+FILE.01,Autosave,EXERCISED,HANDLER,proof IndexedDB and new tab,Wait for save and reopen in the same profile before relying on it.
+FILE.02,Save a portable project,EXERCISED,HANDLER,proof captured save blob,"Save a project with photo and QR art, inspect both asset IDs."
+FILE.03,Open a project,EXERCISED,HANDLER,proof DataTransfer file input and v0.2 walk,"Open a saved copy, change a heading, save under another name and reopen."
+FILE.04,Migrate older documents,EXERCISED,HANDLER,legacy migration changes vtext to vertical text,"Compare pre-import tables, vertical labels and cover artwork against a saved copy."
+FILE.05,Check round trip,EXERCISED,HANDLER,proof separate body and credit saves plus ordinary re-export,Use walk.json with --project. Check the 3/2/2/3/2/2/2/3 block counts before editing.
+OUT.01,Preflight and choose sides,EXERCISED,UNVERIFIED,"media reverse-only supplementary PDF, front-only and both",Check B only for a standalone poster and verify the PDF size.
+OUT.02,Export home PDF,EXERCISED,HANDLER,studio two imposed faces,Export A only and check the lower-right cover.
+OUT.03,Cut line and marks,PARTIAL,UNVERIFIED,studio guides and press marks,Turn off Cut line for a square zine and check the strip guide remains.
+OUT.04,Export press PDF,EXERCISED,UNVERIFIED,studio two press pages,For A4 classic with marks verify a 297×210 mm TrimBox and 319×232 mm media.
+OUT.05,Export web pages,PARTIAL,UNVERIFIED,studio PNG archive with nine entries at 540 px,Export A zine and B poster at 1600 and check nine PNGs.
+OUT.06,Reading PDF,EXERCISED,UNVERIFIED,studio eight reading pages then poster,Request --read and count eight pages in read.pdf.
+PRINT.01,Fold a classic zine,BLOCKED,UNVERIFIED,No physical fold,"Refold lengthwise, push ends inward to open a diamond, flatten with page 1 outside and check 1–8."
+PRINT.02,Duplex poster proof,BLOCKED,UNVERIFIED,No duplex print,Align top-edge indicators on a proof before folding. Inspect reverse after opening.
+PRINT.03,Bind a booklet,BLOCKED,UNVERIFIED,No binding test,A 12-page A5 booklet yields six PDF faces on three A4 sheets. Check outer pair 12 and 1.
+AGENT.01,Generate safely,EXERCISED,UNVERIFIED,"Node 22 and 24 test suite, clean extraction",node scripts/create.mjs examples/walk.json fresh --read --project
+AGENT.02,Preserve the credit,EXERCISED,UNVERIFIED,demo decoded credit runs and annotation bounds,"Inspect page 8, then check the link annotation on the corresponding PDF face."

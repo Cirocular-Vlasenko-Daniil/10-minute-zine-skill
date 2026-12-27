@@ -1,0 +1,281 @@
+{
+  "paper": "#ffffff",
+  "colors": {
+    "ink": "#152d50",
+    "accent": "#ae3924",
+    "meta": "#152d50"
+  },
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "format": "A4",
+  "shape": "classic",
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "title": "LISTEN",
+  "pages": [
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 2,
+          "text": "LISTEN",
+          "size": "XL",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 4,
+          "w": 4,
+          "h": 2,
+          "text": "Four ways to hear a familiar street"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "NEAR",
+          "orientation": "vertical",
+          "size": "L",
+          "color": "accent",
+          "align": "right",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 0,
+          "w": 3,
+          "h": 3,
+          "text": "Stand still. Find the closest sound you can hear.",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 4,
+          "w": 3,
+          "h": 2,
+          "text": "**01** Is it coming from your own body?"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 3,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "FAR",
+          "orientation": "clockwise",
+          "size": "L",
+          "color": "accent",
+          "align": "left",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 3,
+          "text": "Listen past the nearest corner. Follow a sound until it fades.",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 4,
+          "w": 3,
+          "h": 2,
+          "text": "**02** Guess the distance."
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "RHYTHM",
+          "orientation": "vertical",
+          "size": "L",
+          "color": "accent",
+          "align": "left",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 0,
+          "w": 3,
+          "h": 3,
+          "text": "Pick out a beat in the traffic. Tap it against your palm.",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 4,
+          "w": 3,
+          "h": 2,
+          "text": "**03** Notice the first missed beat."
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 3,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "QUIET",
+          "orientation": "clockwise",
+          "size": "L",
+          "color": "accent",
+          "align": "right",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 3,
+          "text": "Wait for a pause between two sounds.",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 4,
+          "w": 3,
+          "h": 2,
+          "text": "**04** What fills the gap?"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "MAP",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "Draw a dot for each sound. Mark where you stood."
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "RETURN",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "Walk the same route at dusk. Which dots have moved?"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "LISTEN",
+          "size": "L",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 4,
+          "h": 2,
+          "text": "A pocket sound walk"
+        }
+      ]
+    }
+  ]
+}

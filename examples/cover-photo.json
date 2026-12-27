@@ -1,0 +1,188 @@
+{
+  "format": "A4",
+  "shape": "classic",
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "paperPrint": true,
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "images": {
+    "scene": "sample:market"
+  },
+  "paper": "#ffeda1",
+  "colors": {
+    "ink": "#1e1022"
+  },
+  "title": "B-SIDE",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "B-SIDE",
+          "y": 0,
+          "h": 1,
+          "align": "left",
+          "size": "XL",
+          "knock": "fill",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "text": "Tape fair   /   02",
+          "y": 5,
+          "h": 1,
+          "align": "left",
+          "knock": "fill",
+          "valign": "middle"
+        }
+      ],
+      "bg": {
+        "asset": "scene",
+        "zoom": 1.65,
+        "px": 0.46,
+        "py": 0,
+        "filter": "color"
+      }
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "First stall",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Six cassettes sit in a shoebox. Each has a different paper sleeve.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Side A",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "The seller points to a date under the label. It was a Sunday.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Side B",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "A set list in blue pencil ends with a question mark.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Trade",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "One tape changes hands for a folded print and two badges.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Test",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "The deck clicks. A voice counts to four. Someone laughs.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Home",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "I file the tape under the name of the street where I found it.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Recorded by hand at the afternoon market.",
+          "y": 0,
+          "h": 2,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

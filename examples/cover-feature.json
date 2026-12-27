@@ -1,0 +1,186 @@
+{
+  "format": "A4",
+  "shape": "classic",
+  "fonts": {
+    "heading": "cormorant-garamond",
+    "body": "lora"
+  },
+  "paperPrint": true,
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "lang": "ru",
+  "paper": "#f5efe5",
+  "colors": {
+    "ink": "#202923",
+    "accent": "#73312d"
+  },
+  "title": "После дождя",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "САДЫ     /     ВЫПУСК 03",
+          "y": 0,
+          "h": 1,
+          "align": "left",
+          "color": "accent"
+        },
+        {
+          "type": "heading",
+          "text": "После\nдождя",
+          "y": 1,
+          "h": 3,
+          "align": "left",
+          "size": "XL"
+        },
+        {
+          "type": "text",
+          "text": "Как меняется запах сада\nза один вечер",
+          "y": 4,
+          "h": 2,
+          "align": "left",
+          "size": "large",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Калитка",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Железная ручка ещё холодная. Под ногами пахнет мокрым песком.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Яблоня",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Капля падает на ладонь. Кожица зелёного яблока пахнет травой.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Дорожка",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Вода ушла под плиты. Между ними остался пряный запах мяты.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Сарай",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Тёплые доски снова пахнут смолой.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Скамья",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "На спинке лежит ветка сирени. Цветы тяжёлые от воды.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Сумерки",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Я закрываю калитку. Мята ещё долго пахнет на рукаве.",
+          "y": 2,
+          "h": 4,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Текст из вечернего дневника",
+          "y": 0,
+          "h": 2,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

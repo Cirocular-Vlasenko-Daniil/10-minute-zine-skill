@@ -1,0 +1,349 @@
+{
+  "format": "A4",
+  "title": "The lost hour",
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "paper": "#ffffff",
+  "colors": {
+    "ink": "#172335",
+    "accent": "#813424",
+    "meta": "#172335"
+  },
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "pages": [
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 2,
+          "text": "The lost hour",
+          "size": "XL",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 3,
+          "h": 2,
+          "text": "A night walk for one player, one die and a pencil.",
+          "size": "large",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "The bargain",
+          "size": "M",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 3,
+          "text": "At midnight, the clock above the floodgate struck eleven. You have until dawn to find the stolen hour.\n\nStart with three coins, a candle wick and the name of someone you trust.",
+          "size": "body",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "The route",
+          "size": "M",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "text": "Visit the quay, the dye works and the bell tower in any order. Each journey takes an hour. Roll on page 6 when you arrive.\n\nMark off each hour on the next page. Dawn breaks after the fourth hour.",
+          "size": "body",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Four hours",
+          "size": "M",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 1,
+          "text": "Cross out one box for each hour spent.",
+          "size": "body",
+          "align": "left"
+        },
+        {
+          "type": "field",
+          "x": 0,
+          "y": 2,
+          "w": 3,
+          "h": 1,
+          "fieldcols": 4,
+          "fieldrows": 1,
+          "pattern": "square"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 4,
+          "w": 3,
+          "h": 2,
+          "text": "Write down any promises below. You can return to a district if time allows.",
+          "size": "body",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "The tower",
+          "size": "M",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "text": "The door has no handle. A pass opens it. A secret path leads to the roof. Otherwise, pay the keeper two coins.\n\nInside the clock, a tiny figure is winding time backwards.",
+          "size": "body",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Night visitors",
+          "size": "M",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 1,
+          "text": "Roll a six-sided die whenever you enter a new district after dark. Read across the row. Before you accept an offer, decide what your character can afford to lose.",
+          "size": "small",
+          "align": "left"
+        },
+        {
+          "type": "table",
+          "x": 0,
+          "y": 2,
+          "w": 3,
+          "h": 3,
+          "cells": [
+            [
+              "d6",
+              "Visitor",
+              "Offer or consequence"
+            ],
+            [
+              "1",
+              "Ferryman",
+              "Pay a coin to cross in silence. Without it, take the long road."
+            ],
+            [
+              "2",
+              "Lamplighter",
+              "Trade a wick for a secret path."
+            ],
+            [
+              "3",
+              "Ink seller",
+              "Give a name. Gain a false pass valid for one night only."
+            ],
+            [
+              "4",
+              "Lost child",
+              "Walk her home. Lose one hour."
+            ],
+            [
+              "5",
+              "Night watch",
+              "Show a pass or lose two coins."
+            ],
+            [
+              "6",
+              "Bell keeper",
+              "Learn who stole the final hour."
+            ]
+          ],
+          "weights": [
+            1,
+            2,
+            5
+          ],
+          "header": 1,
+          "headerstyle": "bold",
+          "rules": "grid",
+          "lineweight": "S",
+          "size": "small",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 5,
+          "w": 3,
+          "h": 1,
+          "text": "If a visitor returns, they remember your last choice. Mark their name whenever you accept a favour. A debt must be settled before you can trade again. If you owe nothing, ask one question about the missing hour.",
+          "size": "small",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "At dawn",
+          "size": "M",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "text": "Name the thief if you learned their identity. The figure steps out of the clock and returns the missing hour.\n\nOtherwise, choose a memory to leave behind. The clock starts again, but the memory belongs to the city.",
+          "size": "body",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Play again",
+          "size": "M",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 3,
+          "text": "Draw a street between two districts. Give it a name. On your next walk, decide which visitor lives there and what they remember about you.",
+          "size": "body",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

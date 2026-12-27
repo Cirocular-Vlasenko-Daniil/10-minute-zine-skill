@@ -1,0 +1,51 @@
+{
+  "format": "Letter",
+  "pages": [
+    {
+      "heading": "Night notes",
+      "text": "A pocket guide to the last hour of daylight",
+      "knock": "fill"
+    },
+    {
+      "heading": "First light",
+      "text": "Find the first window to glow. Sketch its shape in your mind."
+    },
+    {
+      "heading": "Two skies",
+      "text": "Look west, then east. Give each sky a name."
+    },
+    {
+      "heading": "Palette",
+      "table": [
+        [
+          "Time",
+          "Colour"
+        ],
+        [
+          "6 pm",
+          "Apricot"
+        ],
+        [
+          "7 pm",
+          "Slate blue"
+        ]
+      ]
+    },
+    {
+      "heading": "Street map",
+      "text": "Mark each lamp.",
+      "field": "hex"
+    },
+    {
+      "heading": "One sound",
+      "text": "Listen for a sound that repeats. Tap its rhythm on your sleeve."
+    },
+    {
+      "heading": "After dark",
+      "text": "Which detail of the street has disappeared? Which has just appeared?"
+    },
+    {
+      "text": "Place and date\n\n............................"
+    }
+  ]
+}

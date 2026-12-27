@@ -1,0 +1,4 @@
+interface:
+  display_name: "10 Minute Zine for Agents"
+  short_description: "Make zines with photos, posters and editable projects"
+  default_prompt: "Use $ten-minute-zine to turn my topic into an eight-page printable zine."

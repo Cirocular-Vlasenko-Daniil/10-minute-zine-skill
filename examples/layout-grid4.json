@@ -1,0 +1,386 @@
+{
+  "title": "FOUR",
+  "format": "A4",
+  "shape": "classic",
+  "paper": "#d7e3ee",
+  "paperPrint": true,
+  "colors": {
+    "ink": "#152d50",
+    "accent": "#ae253e",
+    "meta": "#152d50"
+  },
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "pages": [
+    {
+      "grid": [
+        4,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 2,
+          "text": "FOUR",
+          "align": "left",
+          "valign": "middle",
+          "size": "XL"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 0,
+          "y": 2,
+          "w": 2,
+          "h": 2,
+          "px": 0.0,
+          "py": 0.14,
+          "zoom": 2.6,
+          "filter": "color"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 2,
+          "y": 2,
+          "w": 2,
+          "h": 2,
+          "px": 1.0,
+          "py": 0.14,
+          "zoom": 2.6,
+          "filter": "color"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 0,
+          "y": 4,
+          "w": 2,
+          "h": 2,
+          "px": 0.0,
+          "py": 0.38,
+          "zoom": 2.6,
+          "filter": "color"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 2,
+          "y": 4,
+          "w": 2,
+          "h": 2,
+          "px": 1.0,
+          "py": 0.38,
+          "zoom": 2.6,
+          "filter": "color"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Frame a story",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 5,
+          "text": "1. Choose **one** object.\n2) Follow its *edges*.\n3. Draw the part you remember.\n\n□ Keep one detail.\n□ Leave room for words.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 3,
+          "px": 0.1,
+          "py": 0.25,
+          "zoom": 1.7,
+          "filter": "color"
+        },
+        {
+          "type": "text",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 3,
+          "text": "I found a tape.",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 1,
+          "h": 3,
+          "text": "Click.\nIt still plays!",
+          "align": "left"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 1,
+          "y": 3,
+          "w": 2,
+          "h": 3,
+          "px": 0.8,
+          "py": 0.08,
+          "zoom": 2,
+          "filter": "color"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "The stall",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 1,
+          "text": "One afternoon",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 4,
+          "w": 3,
+          "h": 2,
+          "text": "Find the smallest detail.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        8
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Three views",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 0,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "px": 0.15,
+          "py": 0.12,
+          "zoom": 2,
+          "filter": "color"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 0,
+          "y": 3,
+          "w": 2,
+          "h": 2,
+          "px": 0.5,
+          "py": 0.22999999999999998,
+          "zoom": 2,
+          "filter": "color"
+        },
+        {
+          "type": "image",
+          "asset": "fair",
+          "x": 0,
+          "y": 5,
+          "w": 2,
+          "h": 2,
+          "px": 0.85,
+          "py": 0.33999999999999997,
+          "zoom": 2,
+          "filter": "color"
+        },
+        {
+          "type": "text",
+          "x": 2,
+          "y": 1,
+          "w": 1,
+          "h": 2,
+          "text": "Sleeves",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 2,
+          "y": 3,
+          "w": 1,
+          "h": 2,
+          "text": "Labels",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 2,
+          "y": 5,
+          "w": 1,
+          "h": 2,
+          "text": "Cases",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 7,
+          "w": 3,
+          "h": 1,
+          "text": "● Keep the light.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Pocket cards",
+          "align": "left",
+          "size": "M"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "**LOOK**\n– What repeats?\n– What changes?",
+          "align": "left",
+          "knock": "fill",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 3,
+          "h": 2,
+          "text": "**TRY**\n▪ Draw a frame.\n▪ Leave a gap.",
+          "align": "left",
+          "knock": "fill",
+          "color": "accent",
+          "valign": "middle"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 5,
+          "w": 3,
+          "h": 1,
+          "text": "★ Keep one detail.",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 2,
+          "text": "✦ A pocket edition from the market.",
+          "align": "left"
+        }
+      ]
+    }
+  ],
+  "images": {
+    "fair": "sample:market"
+  },
+  "spreadBg": {
+    "3": {
+      "asset": "fair",
+      "zoom": 1,
+      "px": 0.5,
+      "py": 0.2,
+      "fade": 0.84,
+      "filter": "color",
+      "color": "accent",
+      "grain": 0.45
+    }
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "format": "A4",
+  "shape": "square",
+  "title": "Last Lift",
+  "paper": "#f9f0d9",
+  "paperPrint": true,
+  "colors": {
+    "ink": "#141f3f",
+    "accent": "#ac2c21",
+    "meta": "#141f3f"
+  },
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "images": {
+    "cover": "lift-cover.png",
+    "passage": "lift-pass.png"
+  },
+  "spreadBg": {
+    "3": {
+      "asset": "passage",
+      "filter": "color",
+      "zoom": 1,
+      "px": 0.5,
+      "py": 0.5
+    }
+  },
+  "pages": [
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "LAST LIFT",
+          "align": "left",
+          "valign": "middle",
+          "size": "XL"
+        }
+      ],
+      "bg": {
+        "asset": "cover",
+        "filter": "color",
+        "zoom": 1,
+        "px": 0.5,
+        "py": 0.5
+      }
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "THE CALL",
+          "align": "left",
+          "valign": "middle",
+          "size": "M",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 2,
+          "text": "A bell rings from an empty cable car. Your sister vanished on this line a year ago. Tonight her voice comes through the speaker.",
+          "align": "left",
+          "valign": "top",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 4,
+          "h": 1,
+          "text": "01  /  PLATFORM",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "THE TICKET",
+          "align": "left",
+          "valign": "middle",
+          "size": "M",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 2,
+          "text": "The station clerk offers a brass key for your last memory of summer. Give it up or climb aboard without the key.",
+          "align": "left",
+          "valign": "top",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 4,
+          "h": 1,
+          "text": "02  /  BOOTH",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "THE CROSSING",
+          "align": "left",
+          "valign": "middle",
+          "size": "M",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 1,
+          "text": "The car stalls. A second cabin glides up beside you.",
+          "align": "left",
+          "valign": "top",
+          "size": "large"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "THE KNOCK",
+          "align": "left",
+          "valign": "middle",
+          "size": "M",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 1,
+          "text": "Three taps. Your sister holds up a ticket dated tomorrow.",
+          "align": "left",
+          "valign": "top",
+          "size": "large"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "THE LOCK",
+          "align": "left",
+          "valign": "middle",
+          "size": "M",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 2,
+          "text": "Use the brass key to open the other door. Without it, ring the bell and trade places with the passenger.",
+          "align": "left",
+          "valign": "top",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 4,
+          "h": 1,
+          "text": "03  /  DOOR",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "THE RETURN",
+          "align": "left",
+          "valign": "middle",
+          "size": "M",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 2,
+          "text": "With the key, you both ride home. Otherwise she steps out alone. A year from now, whose voice will call from the car?",
+          "align": "left",
+          "valign": "top",
+          "size": "large"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 3,
+          "w": 4,
+          "h": 1,
+          "text": "04  /  VALLEY",
+          "align": "left",
+          "valign": "middle",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "text": "ONE MORE RIDE",
+          "align": "left",
+          "valign": "middle",
+          "size": "M",
+          "color": "accent"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 4,
+          "h": 2,
+          "text": "Play alone or take turns reading aloud. Trace the route on the reverse. Decide together what a memory is worth.",
+          "align": "left",
+          "valign": "top",
+          "size": "large"
+        }
+      ]
+    }
+  ],
+  "back": {
+    "type": "poster",
+    "orient": "landscape",
+    "grid": [
+      4,
+      8
+    ],
+    "blocks": [
+      {
+        "type": "heading",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 2,
+        "text": "01 / PLATFORM",
+        "align": "center",
+        "valign": "middle",
+        "size": "M",
+        "color": "accent"
+      },
+      {
+        "type": "text",
+        "x": 0,
+        "y": 2,
+        "w": 1,
+        "h": 1,
+        "text": "Board the last car.",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "text",
+        "x": 0,
+        "y": 5,
+        "w": 1,
+        "h": 1,
+        "text": "Name a summer memory.",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "field",
+        "x": 0,
+        "y": 6,
+        "w": 1,
+        "h": 2,
+        "fieldcols": 12,
+        "fieldrows": 4,
+        "pattern": "square"
+      },
+      {
+        "type": "heading",
+        "x": 1,
+        "y": 0,
+        "w": 1,
+        "h": 2,
+        "text": "02 / BOOTH",
+        "align": "center",
+        "valign": "middle",
+        "size": "M",
+        "color": "accent"
+      },
+      {
+        "type": "text",
+        "x": 1,
+        "y": 2,
+        "w": 1,
+        "h": 1,
+        "text": "Offer a memory.",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "text",
+        "x": 1,
+        "y": 5,
+        "w": 1,
+        "h": 1,
+        "text": "Keep it or take the key.",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "field",
+        "x": 1,
+        "y": 6,
+        "w": 1,
+        "h": 2,
+        "fieldcols": 12,
+        "fieldrows": 4,
+        "pattern": "square"
+      },
+      {
+        "type": "heading",
+        "x": 2,
+        "y": 0,
+        "w": 1,
+        "h": 2,
+        "text": "03 / DOOR",
+        "align": "center",
+        "valign": "middle",
+        "size": "M",
+        "color": "accent"
+      },
+      {
+        "type": "text",
+        "x": 2,
+        "y": 2,
+        "w": 1,
+        "h": 1,
+        "text": "Find the other cabin.",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "text",
+        "x": 2,
+        "y": 5,
+        "w": 1,
+        "h": 1,
+        "text": "Unlock or trade places.",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "field",
+        "x": 2,
+        "y": 6,
+        "w": 1,
+        "h": 2,
+        "fieldcols": 12,
+        "fieldrows": 4,
+        "pattern": "square"
+      },
+      {
+        "type": "heading",
+        "x": 3,
+        "y": 0,
+        "w": 1,
+        "h": 2,
+        "text": "04 / VALLEY",
+        "align": "center",
+        "valign": "middle",
+        "size": "M",
+        "color": "accent"
+      },
+      {
+        "type": "text",
+        "x": 3,
+        "y": 2,
+        "w": 1,
+        "h": 1,
+        "text": "Step off the lift.",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "text",
+        "x": 3,
+        "y": 5,
+        "w": 1,
+        "h": 1,
+        "text": "Who came home?",
+        "align": "center",
+        "valign": "middle",
+        "size": "body"
+      },
+      {
+        "type": "field",
+        "x": 3,
+        "y": 6,
+        "w": 1,
+        "h": 2,
+        "fieldcols": 12,
+        "fieldrows": 4,
+        "pattern": "square"
+      }
+    ]
+  }
+}

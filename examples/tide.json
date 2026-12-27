@@ -1,0 +1,32 @@
+{
+  "title":"Tide marks", "shape":"classic", "format":"A4",
+  "palette":{"id":5,"seed":13}, "colors":{"meta":"#49362f"}, "paperPrint":true,
+  "images":{"water":"signal.png"},
+  "joinCovers":true,
+  "spreadBg":{"7":{"asset":"water","filter":"gray","zoom":1.1,"px":0.4,"py":0.5,"fade":0.84,"blur":1}},
+  "spreadGrid":{"3":true},
+  "pages":[
+    {"blocks":[
+      {"type":"heading","text":"Tide marks","size":"L","h":3,"valign":"middle"},
+      {"type":"text","text":"A drawing walk by the water","y":3,"h":2}]},
+    {"blocks":[
+      {"type":"heading","text":"At the edge","size":"M","h":2},
+      {"type":"text","text":"Find a line of dry salt on a stone. Follow it with your eye until the line breaks.","y":2,"h":4}]},
+    {"blocks":[
+      {"type":"image","asset":"water","filter":"dither","grain":0.5,"color":"accent","rot":90,"zoom":1.2,"px":0.65,"py":0.3,"h":4},
+      {"type":"text","text":"Look for the smaller marks inside the line.","y":4,"h":2}]},
+    {"blocks":[
+      {"type":"text","text":"Draw the tide line.","w":3,"h":1},
+      {"type":"field","pattern":"hex","fieldcols":18,"fieldrows":9,"x":0,"y":1,"w":6,"h":5}]},
+    {},
+    {"bg":{"asset":"water","filter":"color","zoom":1.4,"px":0.8,"py":0.5,"fade":0.86,"blur":1},
+     "blocks":[{"type":"heading","text":"Return","size":"M","h":2},
+      {"type":"text","text":"Come back an hour later. Which stones have disappeared?","y":2,"h":3}]},
+    {"blocks":[{"type":"heading","text":"Compare","size":"M","h":2},
+      {"type":"text","text":"Add a second line in another colour. Leave a gap wherever the water is still moving.","y":2,"h":4}]},
+    {"blocks":[{"type":"text","text":"Unfold for the whole shoreline.","h":2}]}
+  ],
+  "back":{"type":"poster","orient":"portrait","grid":[6,8],"blocks":[
+    {"type":"heading","text":"Tide marks","size":"L","w":6,"h":2},
+    {"type":"image","asset":"water","filter":"dither","grain":0.8,"color":"accent","rot":90,"w":6,"h":6,"y":2}]}
+}

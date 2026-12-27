@@ -1,0 +1,321 @@
+{
+  "format": "A4",
+  "shape": "classic",
+  "paper": "#ffffff",
+  "paperPrint": false,
+  "colors": {
+    "ink": "#152d50",
+    "accent": "#ae253e",
+    "meta": "#152d50"
+  },
+  "fonts": {
+    "heading": "ibm-plex-serif",
+    "body": "ibm-plex-sans"
+  },
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "title": "Field notes",
+  "images": {
+    "street": "sample:market",
+    "ridge": "sample:hills"
+  },
+  "pages": [
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Field notes",
+          "size": "XL",
+          "align": "left",
+          "valign": "middle"
+        },
+        {
+          "type": "image",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 4,
+          "asset": "ridge",
+          "px": 0.5,
+          "py": 0.5,
+          "zoom": 1,
+          "filter": "color"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 5,
+          "w": 3,
+          "h": 1,
+          "text": "A walk in three frames"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "imagecap",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "asset": "street",
+          "px": 0.94,
+          "py": 0.4,
+          "zoom": 1.08,
+          "filter": "color",
+          "caption": "Market / 01A",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 1,
+          "y": 0,
+          "w": 2,
+          "h": 3,
+          "text": "**At the market**\nWatch the gaps between stalls. Wait for the crowd to part."
+        },
+        {
+          "type": "quote",
+          "x": 1,
+          "y": 3,
+          "w": 2,
+          "h": 3,
+          "text": "Leave **room** for motion.",
+          "size": "body",
+          "valign": "middle",
+          "align": "left",
+          "color": "accent",
+          "by": ""
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "asset": "ridge",
+          "px": 0.73,
+          "py": 0.58,
+          "zoom": 1.12,
+          "filter": "color"
+        },
+        {
+          "type": "quote",
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 2,
+          "text": "Keep the *ridge* in view.",
+          "size": "small",
+          "valign": "top",
+          "align": "right",
+          "color": "ink",
+          "by": ""
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 2,
+          "w": 2,
+          "h": 4,
+          "text": "Follow the horizon until it dips. Try a narrow frame there."
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "Market / 01",
+          "orientation": "vertical",
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "type": "image",
+          "x": 1,
+          "y": 0,
+          "w": 2,
+          "h": 6,
+          "asset": "street",
+          "px": 0.32,
+          "py": 0.5,
+          "zoom": 1,
+          "filter": "color"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "image",
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 6,
+          "asset": "ridge",
+          "px": 0.85,
+          "py": 0.5,
+          "zoom": 1,
+          "filter": "color"
+        },
+        {
+          "type": "heading",
+          "x": 2,
+          "y": 0,
+          "w": 1,
+          "h": 6,
+          "text": "Ridge / 02",
+          "orientation": "clockwise",
+          "size": "M",
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "A pause",
+          "size": "XL",
+          "align": "left",
+          "valign": "top"
+        },
+        {
+          "type": "text",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "text": "Listen after the last stall closes. What carries across the empty square?"
+        },
+        {
+          "type": "quote",
+          "x": 0,
+          "y": 3,
+          "w": 3,
+          "h": 3,
+          "text": "The rest is silence.",
+          "size": "large",
+          "valign": "bottom",
+          "align": "left",
+          "color": "ink",
+          "by": "William Shakespeare, Hamlet"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 1,
+          "text": "Last light",
+          "size": "XL",
+          "align": "left",
+          "valign": "top"
+        },
+        {
+          "type": "quote",
+          "x": 0,
+          "y": 1,
+          "w": 3,
+          "h": 1,
+          "text": "**Check** the edges.",
+          "size": "small",
+          "valign": "middle",
+          "align": "left",
+          "color": "accent",
+          "by": ""
+        },
+        {
+          "type": "image",
+          "x": 0,
+          "y": 2,
+          "w": 3,
+          "h": 4,
+          "asset": "street",
+          "px": 0.5,
+          "py": 0.5,
+          "zoom": 1,
+          "filter": "color"
+        }
+      ]
+    },
+    {
+      "grid": [
+        3,
+        6
+      ],
+      "blocks": [
+        {
+          "type": "quote",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 4,
+          "text": "Take *one* frame home.",
+          "size": "large",
+          "valign": "middle",
+          "align": "center",
+          "color": "accent",
+          "by": ""
+        }
+      ]
+    }
+  ]
+}

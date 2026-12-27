@@ -1,0 +1,5 @@
+id,heading,body,use,EN,RU,fallback
+type,ibm-plex-serif,ibm-plex-sans,Typographic covers and precise field notes,PASS,PASS,feature
+photo,oswald,ibm-plex-sans,Narrow titles against busy documentary photography,PASS,PASS,type
+feature,cormorant-garamond,lora,Literary features with a kicker and deck,PASS,PASS,type
+wrap,zine-scriptorium,pt-serif,Expressive landscape covers with a short title,PASS,PASS,feature

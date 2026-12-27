@@ -1,0 +1,193 @@
+{
+  "format": "A4",
+  "shape": "classic",
+  "fonts": {
+    "heading": "oswald",
+    "body": "ibm-plex-sans"
+  },
+  "paperPrint": true,
+  "hf": {
+    "header": {
+      "on": false
+    },
+    "footer": {
+      "on": false
+    }
+  },
+  "images": {
+    "scene": "sample:market"
+  },
+  "paper": "#fff9eb",
+  "colors": {
+    "ink": "#131c30",
+    "accent": "#85311c",
+    "meta": "#39455b"
+  },
+  "title": "TAPES",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "TAPES",
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 2,
+          "align": "right",
+          "valign": "top",
+          "size": "XL"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "First stall",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "Six cassettes sit in a shoebox. Each has a different paper sleeve.",
+          "y": 2,
+          "h": 4,
+          "align": "left",
+          "valign": "top"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Side A",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "The seller points to a date under the label. It was a Sunday.",
+          "y": 2,
+          "h": 4,
+          "align": "left",
+          "valign": "top"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Side B",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "A set list in blue pencil ends with a question mark.",
+          "y": 2,
+          "h": 4,
+          "align": "left",
+          "valign": "top"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Trade",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "One tape changes hands for a folded print and two badges.",
+          "y": 2,
+          "h": 4,
+          "align": "left",
+          "valign": "top"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Test",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "The deck clicks. A voice counts to four. Someone laughs.",
+          "y": 2,
+          "h": 4,
+          "align": "left",
+          "valign": "top"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Home",
+          "y": 0,
+          "h": 2,
+          "align": "left",
+          "size": "M",
+          "valign": "bottom"
+        },
+        {
+          "type": "text",
+          "text": "I file the tape under the name of the street where I found it.",
+          "y": 4,
+          "h": 2,
+          "align": "left",
+          "valign": "bottom"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tape fair   /   02",
+          "y": 3,
+          "h": 2,
+          "valign": "bottom",
+          "align": "left"
+        }
+      ]
+    }
+  ],
+  "joinCovers": true,
+  "spreadBg": {
+    "7": {
+      "asset": "scene",
+      "filter": "color",
+      "zoom": 1.25,
+      "px": 0.85,
+      "py": 0,
+      "fade": 0.67
+    }
+  }
+}
