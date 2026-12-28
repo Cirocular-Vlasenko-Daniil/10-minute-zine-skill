@@ -3,11 +3,14 @@ name: ten-minute-zine
 description: Create and edit printable one-sheet zines, posters, booklets and local .zine projects. Use for folded mini zines, reading PDFs, photo treatments, print-shop output and page images.
 ---
 
-# 10 Minute Zine for Agents · 0.3.20
+# 10 Minute Zine for Agents · 0.3.22
 
 ## Quick start
 
-1. Follow the brief in the user's language. **Square means eight square panels** on a folded sheet, including both covers. A one-page dungeon describes the scope of the adventure. Distribute it across those panels in reading order and use the reverse for a map when useful. Only clarify a real conflict, such as an explicit demand for one undivided page and eight panels on the same face. Respect the requested paper. State your assumptions when unspecified.
+1. Follow the brief in the user's language. **One sheet means one physical sheet. Use both sides by default** for new classic and square zines. A is the main eight-panel fold. On B, choose a Poster (map, event notice or worksheet) for an at-a-glance companion, or a Zine (eight more panels) for a second sequence. An explicit blank back or single-sided request takes priority. **Square means eight square panels** on a folded sheet, including both covers. A one-page dungeon describes the scope of the adventure. Distribute it across those panels in reading order and use the reverse for a map when useful. Only clarify a real conflict, such as an explicit demand for one undivided page and eight panels on the same face. Respect the requested paper. State your assumptions when unspecified.
+
+   **Start with the native grid and editable blocks.** Use heading and text blocks, image for photos, imagecap with caption for useful labels, table for data, and native fields, QR codes and dividers where appropriate. Try a different grid, crop or layout first.
+
 2. For square folds, photos, backgrounds or a reverse, use `scripts/browser.py`. **Before layout**, run this bundled check from the extracted folder with desktop Chrome or Chromium and Python 3.9+ on macOS or Linux. Use new output directories each time.
 
 ~~~sh
@@ -21,13 +24,13 @@ python3 -B scripts/browser.py check/project.zine reopened --project --read
 ## Decide before layout
 
 - Choose a format that fits the brief. Keep paper size, fold, finished page, stock and colour separate. Read the [feature guide](docs/browser.md) and [coverage](docs/coverage.csv) before promising features.
-- For art outside the grid use `bg` on one panel or `spreadBg` across a pair. Let silhouettes, diagonals and displaced glitch strips cross cells or the fold. Reserve quiet areas for live text. Keep labels, controls and other editable elements in separate blocks. Page grids can stay independent under one image. Inspect the whole spread.
+- Use `bg` on a page or `spreadBg` across a pair only when the editor cannot draw the graphic or when building a complex composition from blocks would overcrowd it. Put only the necessary artwork in the background. Keep meaningful text, labels, captions and tables in editable blocks. Leave quiet areas behind them and check contrast, seams and folds. Compare the [two editable studies](docs/layouts.md#native-grid-or-background).
 - Set one face, weight and printed point size per heading level. Match grid scale as well as the size preset. Reflow a long heading or give it more room before changing the whole level. Check actual PDF sizes.
 - Resolve incompatible choices before export. An A5 saddle-stitched booklet needs A4 paper. A square fold on Letter is a separate choice. Ask which constraint to keep when the brief conflicts.
 - Leave the cover free of automatic dividers. Add one for a meaningful boundary such as a time shift or a change of speaker. For a deliberate motif, repeat individual one-cell dividers within the block budget. See [dividers](docs/layouts.md#dividers).
-- Plan in reading order. Give each facing pair a purpose. Keep body text flush left with a ragged right edge. Centre only a cover or a short accent that benefits from symmetry. Keep words, faces and QR codes clear of folds and trim. When a panorama suits the story, wrap the back cover on the left into the front on the right. Share a background or grid only where the composition crosses the seam. Keep independent text columns otherwise.
-- Use the editor for page or spread photos. Frame the subject with crop, zoom and pan. Rotate, dither, tint, invert, blur or fade only as the material warrants. List native palettes and choose one for the story. Check ink, captions and accents on the actual background, including over photographs and on unprinted paper. See the [tested commands and spread example](docs/browser.md#design-a-spread).
-- Let the content determine the reverse. Leave it empty, add a poster (portrait unless the material needs landscape) or use a second folded zine. A booklet already uses both sides.
+- Plan in reading order. Give each facing pair a purpose. Keep body text flush left with a ragged right edge. Centre only a cover or a short accent that benefits from symmetry. Keep words, faces and QR codes clear of folds and trim. When a continuous panorama must run behind live blocks across the fold, wrap the back cover on the left into the front on the right. Share a background or grid only where the composition crosses the seam. Keep independent text columns otherwise.
+- Place ordinary photos in native image frames. Frame the subject with crop, zoom and pan. Rotate, dither, tint, invert, blur or fade only as the material warrants. List native palettes and choose one for the story. Check ink, captions and accents on the actual background, including over photographs and on unprinted paper. See the [tested commands and spread example](docs/browser.md#design-a-spread).
+- Use the [side B guide](docs/browser.md#one-physical-sheet). Supply back explicitly through scripts/browser.py. Prefer portrait for a classic poster unless a wide layout fits better. Square folds use a landscape strip. Check the slit, trim and orientation on both sides. Preserve existing projects when editing unless asked to change the reverse. A booklet already uses both sides.
 - Proof the reading pairs and cover seam, then inspect the imposed PDF for orientation, join continuity, legibility, fold, cut and credit clearance. Check both sides at actual size and note what still needs a paper proof. Never claim a physical test from a preview.
 
 ## Unified block (Цельный блок)
@@ -48,7 +51,7 @@ python3 -B scripts/browser.py check/project.zine reopened --project --read
 
 ```sh
 python3 scripts/browser.py examples/unit.json near-far --read --project
-python3 scripts/browser.py near-far/project.zine reopened --read --project
+python3 scripts/browser.py near-far/project.zine near-far-again --read --project
 ```
 
 ## Choose type and proof the cover
@@ -82,8 +85,8 @@ python3 scripts/browser.py near-far/project.zine reopened --read --project
 
 ## Choose a workflow
 
-- For an eight-page text zine with optional tables or drawing grids, use Node.js 22+ and [walk.json](examples/walk.json) or [night.json](examples/night.json). Run `node scripts/create.mjs input.json result`. See the [compact interface](docs/interface.md).
-- For square folds, native palettes, spreads, images, a poster, booklets, precise layout, QR, PNG, press output or editing an existing project, use the local editor with Python 3.9+ and desktop Chrome or Chromium on macOS or Linux. Copy [studio.json](examples/studio.json) and its local image into the job folder or provide a trusted .zine file. Run `python3 scripts/browser.py job.json result --preview`. See the [editor interface](docs/browser.md). No Node installation is needed for this workflow.
+- Only for an explicitly single-sided classic eight-page text zine with optional tables or drawing grids, use Node.js 22+ and [walk.json](examples/walk.json) or [night.json](examples/night.json). Run `node scripts/create.mjs input.json result`. See the [compact interface](docs/interface.md).
+- For two-sided sheets, square folds, native palettes, spreads, images, a poster, booklets, precise layout, QR, PNG, press output or editing an existing project, use the local editor with Python 3.9+ and desktop Chrome or Chromium on macOS or Linux. Copy [studio.json](examples/studio.json) and its local image into the job folder or provide a trusted .zine file. Run `python3 scripts/browser.py job.json result --preview`. See the [editor interface](docs/browser.md). No Node installation is needed for this workflow.
 
 ## Prepare and deliver
 

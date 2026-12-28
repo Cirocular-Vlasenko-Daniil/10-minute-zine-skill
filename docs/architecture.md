@@ -20,7 +20,7 @@ Generation uses Node alone. Maintainers can build an archive from a reviewed tre
 
 ```sh
 node scripts/test.mjs
-python3 scripts/package.py 10minutezine-agents-v0320.zip
+python3 scripts/package.py 10minutezine-agents-v0322.zip
 ```
 
 The packager selects release files, fixes ZIP timestamps, refuses to overwrite, reads entries back and prints SHA256. Check the file list and extract into a fresh directory. Run both commands from the README there. Update package version, page, start guide, changelog and verification notes together.
@@ -29,7 +29,7 @@ After rights and release approval, attach the versioned ZIP and checksum to a ma
 
 Stage agents/index.html at /agents/ with SKILL.md at the site root and the linked guides under /docs/. Keep Pages limited to lightweight static content. Once the repository is known, add the verified version-specific Release asset link and checksum beside the instructions. Refresh the entry page on release and test its links from a clean cache. This preview has no published release URL. A local MCP service is deferred.
 
-## Browser path in 0.3.20
+## Browser path in 0.3.22
 
 The Python runner uses Chrome DevTools Protocol over inherited POSIX descriptors. The synthetic zine.invalid origin never needs a DNS response. Fetch interception maps editor modules, CSS, samples and fonts to local bytes. The three vendor files and six matching fonts are shared with Node. The browser adapter appends bridge.js to the pinned main module in memory. It substitutes a blank startup, disables analytics and extends PDF export with reading slots and a credit rectangle for the last front page. The source snapshot is private to the Skill. Directly opening editor.html outside the adapter is unsupported.
 

@@ -110,6 +110,10 @@ def test(root):
         changed,_,_=export(saved,[dict(op='set',page=4,index=0,props=dict(text='THE PASS')),
             dict(op='set',page=1,side=1,index=3,props=dict(fieldcols=8))])
         final,reader,sheet=export(changed)
+        final_side=final['doc']['sides'][0]
+        assert final_side['spreadBg']==side['spreadBg']
+        assert final_side['pages'][0]['bg']==side['pages'][0]['bg']
+        assert final['assets']==saved['assets']
         assert final['doc']['sides'][1]['poster']['blocks'][3]['fieldcols']==8
         assert final['doc']['sides'][0]['pages'][3]['blocks'][0]['text']=='THE PASS'
         assert 'PASS' in ''.join(t for *_,t in reader['out'][3]['runs'])

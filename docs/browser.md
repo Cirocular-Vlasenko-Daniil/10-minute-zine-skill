@@ -1,8 +1,19 @@
-# Local editor jobs · 0.3.20
+# Local editor jobs · 0.3.22
 
 Run the bundled beta 12afc55 editor in a private desktop Chromium process. Use Python 3.9 or later on macOS or Linux. Chrome on macOS was tested. Linux needs a working sandboxed Chrome or Chromium executable and remains untested. Windows lacks the POSIX pipe setup used here. No third-party Python packages are required. The browser and Python are separate prerequisites. Simple text jobs can use the [Node CLI](interface.md) instead.
 
 For headings on the same visual line, use [headingGroup](alignment.md#paired-headings).
+
+## One physical sheet
+
+**One sheet means one physical sheet. Use both sides by default** for new classic and square zines. A is the main eight-panel fold. On B, choose a Poster (map, event notice or worksheet) for an at-a-glance companion, or a Zine (eight more panels) for a second sequence. An explicit blank back or single-sided request takes priority.
+
+Use scripts/browser.py. The agent supplies the reverse in the job. The renderer preserves omitted backs for existing jobs. For a new single-sided request omit `back` and print just A. For duplex printing use print.pdf with A then B, one PDF page per side at actual size. The --reverse flag only adds a separate file. Booklets already have their own imposition.
+
+- Keep eight objects in pages for A. For a poster use e.g. `"back":{"type":"poster","orient":"landscape","grid":[3,6],"blocks":[{"type":"heading","x":0,"y":0,"w":3,"h":1,"text":"Route"}]}` and complete the map. Keep key details off the central slit and folds.
+- For a second story use `"back":{"type":"zine","pages":[{},{},{},{},{},{},{},{}]}`. Fill all eight in reading order. Refold with B outside to read the other zine.
+- Check each folded face in print.pdf. Across the top expect 5, 4, 3, 2 upside down and below 6, 7, 8, 1 upright. For two landscape faces use short-edge duplex. The square poster occupies the wide retained area regardless of orient (297 × 148.5 mm on A4). Align both bottom waste strips before trimming.
+- Prefer portrait for classic posters unless the material is wide. A portrait B follows a landscape A with swapped PDF dimensions. Check the printer preview for automatic rotation, matching stock and scale. Proof one copy before a run. Use read.pdf for reading order only.
 
 ## First run
 
@@ -49,6 +60,8 @@ A sheet or booklet accepts title, fonts with heading and body IDs from [the mani
 Each page has blocks and an optional grid [columns,rows]. Coordinates x and y start at zero. Width w and height h are positive cell counts. Default grids are 3 by 6 for classic, 3 by 3 for square, 4 by 8 for booklets and 3 by 8 for posters. See GRIDS and BLOCKS in [model.js](../editor/js/model.js) for all presets and defaults. Leave the full last row of the last front page empty for one editable credit. No automatic relocation of user content. Inspect contrast visually over a background image.
 
 [Signal garden](../examples/studio.json) contains all nine block types. Heading, text and quote accept text. Text columns use cols, text2 and text3. Quotes use by. Tables use cells, weights, header, rowheader, headerstyle, rules and outline. Field uses pattern square or hex, fieldcols and fieldrows. Divider uses style. Both image and imagecap use asset. Only imagecap renders a caption below the photo. A QR block accepts url, caption, qrx, qry, qrimg, qrmode pixel, center or full, qrsize, qrzoom and qrver. Always scan a printed proof.
+
+**Start with the native grid and editable blocks.** Use heading and text blocks, image for photos, imagecap with caption for useful labels, table for data, and native fields, QR codes and dividers where appropriate. Try a different grid, crop or layout first. Use `bg` on a page or `spreadBg` across a pair only when the editor cannot draw the graphic or when building a complex composition from blocks would overcrowd it. Put only the necessary artwork in the background. Keep meaningful text, labels, captions and tables in editable blocks. Leave quiet areas behind them and check contrast, seams and folds. See [the two studies](layouts.md#native-grid-or-background).
 
 Set images to an alias map such as `{"card":"signal.png"}`. Use the alias in asset or qrimg. Import supports local PNG, JPEG and WebP. The editor limits the long edge to 3000 pixels and stores transparent material as PNG and opaque material as JPEG. Use filter color, gray or dither, grain in mm, invert, blend multiply, rot in quarter turns expressed as degrees, zoom and normalized px and py. Page bg uses the same framing with blur and fade. A shared spread background is indexed by the zero-based left page. The editor controls which settings combine. Advanced block properties use the native schema and do not all have independent validation.
 
@@ -123,9 +136,9 @@ Reject conflicting choices before preparing artwork. For an A5 booklet use `"boo
 
 - Set `"shape":"classic","format":"A4"` for a folded A4 sheet. Change shape to square for a square fold. For saddle stitching use `"booklet":"A5","count":8,"stock":100` with eight pages and omit shape, format and back. A4 finished pages require A3 sheets. A5, A6 and A7 use A4. HL and QL use Letter.
 - In the example, pages 2–3 pair an observation with its detail. Pages 4–5 share a drawing field. The key in `"spreadGrid":{"3":true}` is the zero-based left page. Place all six columns on the left and keep the right page empty. To merge existing blocks instead, start with separate grids and use `"actions":[{"op":"join","page":4}]`. Action pages start at one.
-- For the cover photo use `"joinCovers":true` and `"spreadBg":{"7":{"asset":"water","filter":"gray","zoom":1.1,"px":0.4,"py":0.5,"fade":0.84,"blur":1}}`. Page 8 is left of page 1. For a booklet use the final page index. For pages 2–3 use key 1. The background can span the fold without joining text grids.
-- For a single page put `"bg":{"asset":"water","filter":"color","zoom":1.4,"px":0.8,"py":0.5,"fade":0.86,"blur":1}` inside its page object. Replace the image mapping with `"images":{"water":"shore.jpg"}` to use a nearby local photo. Use the native crop through zoom and px/py (0 to 1). Page 3 rotates 90 degrees and uses dither with a 0.5 mm grain. Inspect framing after rotation. Use gray or color for continuous tones.
-- Omit back for a blank reverse. The example uses a portrait poster. Choose landscape for a wide subject. A second zine takes `"back":{"type":"zine","pages":[{},{},{},{},{},{},{},{}]}` with your content in those eight objects.
+- For a continuous cover image under separate live blocks across the fold use `"joinCovers":true` and `"spreadBg":{"7":{"asset":"water","filter":"gray","zoom":1.1,"px":0.4,"py":0.5,"fade":0.84,"blur":1}}`. Page 8 is left of page 1. For a booklet use the final page index. For pages 2–3 use key 1. The background can span the fold without joining text grids.
+- Page 6 demonstrates a faded full-page texture behind live text that a separate grid frame cannot overlap. For this effect put `"bg":{"asset":"water","filter":"color","zoom":1.4,"px":0.8,"py":0.5,"fade":0.86,"blur":1}` inside its page object. Replace the image mapping with `"images":{"water":"shore.jpg"}` to use a nearby local photo. Use the native crop through zoom and px/py (0 to 1). Page 3 rotates 90 degrees and uses dither with a 0.5 mm grain. Inspect framing after rotation. Use gray or color for continuous tones.
+- Omit back when a blank reverse is explicitly requested. The example uses a portrait poster. Choose landscape for a wide subject. A second zine takes `"back":{"type":"zine","pages":[{},{},{},{},{},{},{},{}]}` with your content in those eight objects.
 
 Inspect A-08 beside A-01 and A-04 beside A-05. Confirm the pattern continues across the seam and the fold misses the lettering. Inspect print.pdf at 100 percent for the rotated row, centre slit, back-cover credit and poster orientation. Check duplex feed on a sample sheet before a print run.
 

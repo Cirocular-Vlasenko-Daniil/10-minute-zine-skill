@@ -11,6 +11,8 @@ Run `python3 scripts/browser.py --font-pairs` to list the four tested combinatio
 
 Copy both IDs into the top level of a browser job. For example, use `"fonts":{"heading":"oswald","body":"ibm-plex-sans"}`. Select the fallback row when the title feels cramped, the style competes with the subject or the requested characters fail. Replace both IDs and render again. The adapter does not silently switch families. Keep user-specified typography unless a change is agreed.
 
+Use an image block for an ordinary photograph. The photo and wrap studies need a continuous photograph reaching the trim behind editable titles.
+
 Start a short title at XL. When the visual focus is the page centre, prefer [centring on both axes](alignment.md#covers). Otherwise follow the left margin or a strong edge in the image. Keep letters inside the trim. Check the actual line breaks, surrounding space and photo contrast. Try ordinary case if capitals crowd the line. Then consider a deliberate break between words before stepping down to L or M. Render again after every font change. The compact command starts the cover at XL and reduces it on overflow. Browser jobs use the size you specify.
 
 ## Four local studies

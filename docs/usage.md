@@ -1,5 +1,7 @@
 # Making a zine
 
+**One sheet means one physical sheet. Use both sides by default** for new classic and square zines. A is the main eight-panel fold. On B, choose a Poster (map, event notice or worksheet) for an at-a-glance companion, or a Zine (eight more panels) for a second sequence. An explicit blank back or single-sided request takes priority. Use the [browser workflow](browser.md#one-physical-sheet) for both sides.
+
 For covers, facing pages, a portrait reverse and palette selection follow the [Tide marks tutorial](browser.md#design-a-spread). The one-sided print directions below apply to the compact examples.
 
 Start with [an English night walk](../examples/night.json) or [a Cyrillic walking exercise](../examples/walk.json). Copy the JSON, edit the copy and run from the Skill folder.

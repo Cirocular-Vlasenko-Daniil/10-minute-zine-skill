@@ -50,6 +50,23 @@ for i,(page,key,hexcode) in enumerate(zip(panels(b),['ink','accent'],['142F43','
 
 
 project = json.loads((b/'project.zine').read_text())
+front, reverse = project['doc']['sides']
+assert not front.get('spreadBg') and not any(p.get('bg') for p in front['pages'])
+assert not reverse['poster'].get('bg')
+poster = reverse['poster']['blocks']
+assert [x['type'] for x in poster] == ['heading','imagecap','imagecap','text','table']
+for name in ('print','read'):
+    with fitz.open(b/(name+'.pdf')) as pdf:
+        assert len(pdf) == (2 if name=='print' else 9)
+        page = pdf[-1]
+        assert len(page.get_image_info()) == 2
+        for label in [poster[i]['caption'] for i in (1,2)] + sum(poster[4]['cells'],[]):
+            assert label in page.get_text(), label
+        for x,y,right,bottom,*_ in page.get_text('words'):
+            for crease in (74.25,148.5,222.75):
+                assert right*25.4/72 < crease-2 or x*25.4/72 > crease+2
+poster[1]['caption']='Stalls'
+poster[4]['cells'][2][2]='Beat'
 for page in project['doc']['sides'][0]['pages'][3:5]:
     heading, note, photo, table = page['blocks']
     heading['text'] = 'New heading'
@@ -63,5 +80,8 @@ with fitz.open(edited/'read.pdf') as proof:
     for index, page in enumerate(panels(edited), 3):
         assert page['blocks'][2]['zoom'] == 1.2
         assert all(s in proof[index].get_text() for s in ('New heading','New note','New frame'))
+for name in ('read','print'):
+    with fitz.open(edited/(name+'.pdf')) as pdf:
+        assert all(t in pdf[-1].get_text() for t in ('Stalls','Beat'))
 tmp.cleanup()
 print('Near / Far passed')

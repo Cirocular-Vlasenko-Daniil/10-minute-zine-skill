@@ -1,4 +1,6 @@
-# Compact command and input contract · 0.3.20
+# Compact command and input contract · 0.3.22
+
+This compact generator is for explicitly one-sided classic jobs. For the default two-sided sheet follow the [browser guide](browser.md#one-physical-sheet).
 
 ```sh
 node scripts/create.mjs INPUT.json NEW_DIRECTORY [--read] [--project]

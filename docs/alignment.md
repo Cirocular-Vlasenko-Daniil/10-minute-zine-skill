@@ -63,7 +63,7 @@ Open preview.png to see the editor. Compare 01.png from pages.zip with page 1 in
 
 ### Photograph across the fold
 
-The photograph uses joinCovers and a single spreadBg entry with key 7. The back is on the left and the front on the right. In the bottom row of print.pdf inspect the last two panels together. Check image continuity, the position of the subject at the fold and clearance for both the title and credit. Then inspect page 1 alone as a reader would see the folded cover. The title must still balance on that single page.
+This study needs one crop across the fold beneath separate headings. For a framed photo use image or imagecap. The photograph uses joinCovers and a single spreadBg entry with key 7. The back is on the left and the front on the right. In the bottom row of print.pdf inspect the last two panels together. Check image continuity, the position of the subject at the fold and clearance for both the title and credit. Then inspect page 1 alone as a reader would see the folded cover. The title must still balance on that single page.
 
 Choose a quiet patch in the actual crop. Check dark type against the darkest area under the lettering, or light type against the lightest. Reframe, fade or move the image before adding a panel. The sample is a placement proof at about 62 effective DPI. Replace it with a larger local photograph before production and proof it at actual size.
 

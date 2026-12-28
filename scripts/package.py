@@ -10,7 +10,7 @@ patterns = (
     'agents/openai.yaml', 'agents/index.html', 'docs/*.md', 'examples/*.json',
     'engine/*.js', 'fonts/*.ttf', 'fonts/fonts.json', 'fonts/licenses/*.txt',
     'vendor/*.cjs', 'vendor/licenses/*.txt', 'vendor/licenses/*.md',
-    'scripts/*.mjs', 'scripts/offline-check.cjs', 'scripts/package.py', 'scripts/browser.py', 'scripts/bridge.js', 'scripts/palettes.js', 'scripts/test-design.py', 'scripts/test-covers.py', 'scripts/test-layouts.py', 'scripts/test-squares.py', 'scripts/test-alignment.py', 'scripts/test-fixes.py', 'scripts/test-unit.py', 'scripts/test-dense.py', 'scripts/test-lift.py', 'scripts/test-turn.py', 'scripts/test-columns.py', 'scripts/test-heading-pairs.py', 'scripts/test-knockout.py', 'scripts/test-browser.py', 'scripts/test-links.py',
+    'scripts/*.mjs', 'scripts/offline-check.cjs', 'scripts/package.py', 'scripts/browser.py', 'scripts/bridge.js', 'scripts/palettes.js', 'scripts/test-design.py', 'scripts/test-covers.py', 'scripts/test-layouts.py', 'scripts/test-squares.py', 'scripts/test-alignment.py', 'scripts/test-fixes.py', 'scripts/test-duplex.py', 'scripts/test-unit.py', 'scripts/test-dense.py', 'scripts/test-lift.py', 'scripts/test-turn.py', 'scripts/test-columns.py', 'scripts/test-heading-pairs.py', 'scripts/test-knockout.py', 'scripts/test-browser.py', 'scripts/test-links.py',
     'examples/*.png', 'editor/editor.html', 'editor/css/app.css', 'editor/js/*.js',
     'editor/fonts/*.ttf', 'editor/fonts/licenses/*.txt', 'editor/fonts/fonts.json',
     'editor/samples/*.zine', 'docs/*.csv',

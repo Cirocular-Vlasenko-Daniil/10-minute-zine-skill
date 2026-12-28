@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.22 · Native grid first
+
+Prefer editable blocks. Limit backgrounds to essential artwork. Add a captioned comparison sheet to Near / Far.
+
+## 0.3.21 · One physical sheet
+
+Plan both faces by default. Keep explicit one-sided requests and existing job semantics. Add A4 imposition tests.
+
 ## 0.3.20 · Unified block
 
 Plan a section across four independently editable blocks. Near / Far demonstrates one edge per joint, matched dither and reversed headers in two inks.

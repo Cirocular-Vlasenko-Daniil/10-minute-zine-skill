@@ -4,7 +4,7 @@
 
 **A local Skill for making printable zines from a draft.** It uses the 10 Minute Zine layout engine to turn a manuscript, mini-comic, workshop handout or tabletop adventure into a PDF arranged for printing and folding. Keep an editable `.zine` to change the layout later.
 
-[Visit the project website](https://10minutezine.com/agents/) · [Download v0.3.20](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/download/v0.3.20/10minutezine-agents-v0320.zip) · [Release notes and checksum](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/tag/v0.3.20)
+[Visit the project website](https://10minutezine.com/agents/) · [Download v0.3.22](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/download/v0.3.22/10minutezine-agents-v0322.zip) · [Release notes and checksum](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/tag/v0.3.22)
 
 ## What you can make
 
@@ -15,11 +15,13 @@
 | Stapled booklet | Multi-sheet work with room for longer text and more images |
 | Poster or map | An optional reverse side for a folded zine |
 
+For a folded zine on one sheet, the agent plans both sides by default: a primary zine on the front, with a poster or a second zine on the reverse. The editable grid and native blocks are the first choice for layout.
+
 The default result is a print-ready PDF. Ask for a PDF in reading order or an editable `.zine` project as well. The Skill lays out and exports files locally without uploading them to a rendering service.
 
 ## Use with an agent
 
-1. [Download the release ZIP](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/download/v0.3.20/10minutezine-agents-v0320.zip) and extract the whole `ten-minute-zine` folder.
+1. [Download the release ZIP](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/download/v0.3.22/10minutezine-agents-v0322.zip) and extract the whole `ten-minute-zine` folder.
 2. Install it as a folder-based Skill or ask an agent with local file and command access to follow [SKILL.md](SKILL.md) in that folder.
 3. Give your agent a draft, the format you want and the outputs you need.
 
@@ -47,7 +49,7 @@ Open `print.pdf` for the imposed sheet, `read.pdf` for reading order and `projec
 - [Layout patterns](docs/layouts.md) show covers, spreads and square zines.
 - [Local editor guide](docs/browser.md) covers setup, assets and the browser adapter.
 - [Command and JSON reference](docs/interface.md) covers the inputs and output flags.
-- [Verification notes](docs/verification.md), [coverage matrix](docs/coverage.csv) and [changelog](CHANGELOG.md) record what the preview supports.
+- [Verification notes](docs/verification.md), [coverage matrix](docs/coverage.csv) and [changelog](CHANGELOG.md) record what this release supports.
 - [Architecture and release process](docs/architecture.md) documents packaging and engine updates.
 
 ## Licensing

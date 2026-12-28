@@ -1,6 +1,14 @@
-# Verification · 0.3.20
+# Verification · 0.3.22
 
-Run `python3 -B scripts/test-unit.py` with Chrome and PyMuPDF (tested with 1.26.5). Only this optional PDF inspection test needs PyMuPDF. Check the six joints on pages 4–5 in each export, reversed headers, contrast and independent edits after reopening. Physical printing remains untested.
+Run `python3 -B scripts/test-unit.py` and `python3 -B scripts/test-lift.py` for the [two studies](layouts.md#native-grid-or-background). The first also checks native captions and cells on B. Confirm the heading and field edits on Last Lift preserve both background references.
+
+## Verification · 0.3.21
+
+Run `python3 -B scripts/test-duplex.py proofs` with Chrome and PyMuPDF in a fresh output directory. Check classic and square A4 with a landscape poster, second zine and explicit one-sided output, plus classic portrait B. Compare printed label positions and directions to reading pages. Physical feed and registration require a printer.
+
+## Verification · 0.3.20
+
+Run `python3 -B scripts/test-unit.py` with Chrome and PyMuPDF (tested with 1.26.5). The duplex test also uses PyMuPDF. Check the six joints on pages 4–5 in each export, reversed headers, contrast and independent edits after reopening. Physical printing remains untested.
 
 ## Verification · 0.3.19
 

@@ -2,6 +2,14 @@
 
 Run from the extracted folder with Python 3.9+ and Chrome. Use a fresh output folder for each command.
 
+## Native grid or background
+
+**Start with the native grid and editable blocks.** Use heading and text blocks, image for photos, imagecap with caption for useful labels, table for data, and native fields, QR codes and dividers where appropriate. Try a different grid, crop or layout first. Use `bg` on a page or `spreadBg` across a pair only when the editor cannot draw the graphic or when building a complex composition from blocks would overcrowd it. Put only the necessary artwork in the background. Keep meaningful text, labels, captions and tables in editable blocks. Leave quiet areas behind them and check contrast, seams and folds.
+
+- [Near / Far](../examples/unit.json) uses the grid throughout. On pages 4–5 one-sided edge extensions join the heading, explanation, image and table. Side B pairs two captioned photos with an editable comparison table. Reframe either photo, change its caption and edit a cell individually. No background is needed.
+- [Last Lift](../examples/last-lift.json) needs freeform shapes the editor cannot draw. Only the illustration crosses cell boundaries. Inspect the cable across pages 4–5. Change a heading without replacing the artwork. Keep the two text grids independent.
+- The panorama studies use one continuous crop behind independent blocks on either side of a fold. For a simple photo beside copy, follow [Field notes](../examples/layout-columns.json) instead. A photograph alone is no reason to use a background.
+
 ~~~sh
 python3 scripts/browser.py examples/layout-steps.json steps --read --project --png 540
 python3 scripts/browser.py examples/layout-comic.json comic --read --project --png 540
@@ -260,6 +268,6 @@ Inspect read.pdf and print.pdf at 100% with scaling disabled. On the sheet, page
 
 ```sh
 python3 scripts/browser.py examples/unit.json near-far --read --project
-python3 scripts/browser.py near-far/project.zine reopened --read --project
+python3 scripts/browser.py near-far/project.zine near-far-again --read --project
 ```
 
