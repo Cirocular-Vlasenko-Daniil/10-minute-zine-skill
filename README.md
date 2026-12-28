@@ -1,57 +1,57 @@
 # 10 Minute Zine for Agents
 
-See [Near / Far](examples/unit.json) for two unified sections on pages 4–5. Follow the Unified block instructions in SKILL.md.
+[![Folded paper zines and their print sheet, in red and blue ink](assets/cover.jpg)](https://10minutezine.com/agents/)
 
-The 0.3.20 local preview offers two workflows. The compact generator runs in Node.js 22+. The editor adapter uses the pinned editor, Python 3.9+ and a local Chrome or Chromium executable on macOS or Linux. Both run without installing packages, hosting a web server or sending the manuscript to a remote renderer.
+**A local Skill for making printable zines from a draft.** It uses the 10 Minute Zine layout engine to turn a manuscript, mini-comic, workshop handout or tabletop adventure into a PDF arranged for printing and folding. Keep an editable `.zine` to change the layout later.
 
-## Start with the editor
+[Visit the project website](https://10minutezine.com/agents/) · [Download v0.3.20](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/download/v0.3.20/10minutezine-agents-v0320.zip) · [Release notes and checksum](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/tag/v0.3.20)
 
-Extract the whole ZIP and enter the ten-minute-zine directory. On macOS the default Chrome installation is discovered automatically. Elsewhere set CHROME to the executable path if needed.
+## What you can make
 
-```sh
-python3 scripts/browser.py examples/studio.json studio --read --project --press --png 1080
-python3 scripts/browser.py studio/project.zine reopened --read
-```
+| Format | Best for |
+| --- | --- |
+| Eight-page mini-zine | Pocket guides, poems, handouts and short adventures |
+| Eight-panel square zine | Comics, photo sequences and illustrated stories |
+| Stapled booklet | Multi-sheet work with room for longer text and more images |
+| Poster or map | An optional reverse side for a folded zine |
 
-Signal garden exercises nine block types and a poster on side B. Its graphic is a synthetic test pattern. Check the reported effective DPI before using any photograph in print. The signal pattern intentionally exercises low-resolution handling.
-
-Read the [browser guide](docs/browser.md), [verification log](docs/verification.md) and [98-row coverage matrix](docs/coverage.csv). Existing projects should be trusted local files. Preserve a copy of the original.
-
-## Start with text only
-
-
-Extract the entire release archive. Keep the `ten-minute-zine` folder intact. Open a terminal there with Node.js 22 or later. No package installation or browser is needed.
-
-```sh
-node --version
-node scripts/create.mjs examples/night.json first
-node scripts/create.mjs examples/walk.json second --read --project
-```
-
-Print `first/print.pdf` single-sided at actual size in landscape. The upside-down panels fold upright. Open `second/read.pdf` to inspect reading order. Each run needs a new output folder.
+The default result is a print-ready PDF. Ask for a PDF in reading order or an editable `.zine` project as well. The Skill lays out and exports files locally without uploading them to a rendering service.
 
 ## Use with an agent
 
-Give an agent with local file and command access the extracted folder. If its host supports folder installation, select the folder containing [SKILL.md](SKILL.md). Otherwise ask it to read that file in place. A host that only accepts pasted text cannot execute this package.
+1. [Download the release ZIP](https://github.com/Cirocular-Vlasenko-Daniil/10-minute-zine-skill/releases/download/v0.3.20/10minutezine-agents-v0320.zip) and extract the whole `ten-minute-zine` folder.
+2. Install it as a folder-based Skill or ask an agent with local file and command access to follow [SKILL.md](SKILL.md) in that folder.
+3. Give your agent a draft, the format you want and the outputs you need.
 
-> Make a printable field guide to six shapes of clouds. Put a small observation table on page 7. Include a reading PDF and the editable project.
+> Turn this field guide into an eight-page A4 mini-zine. Keep the steps and the observation table. Return a PDF for printing, a PDF for reading and the editable .zine project.
 
-The compact generator supports Latin and Cyrillic text, tables and grids. Images, posters and multi-sheet booklets are out of scope. See [usage](docs/usage.md), [JSON and CLI](docs/interface.md), [architecture and release](docs/architecture.md), [verification](docs/verification.md) and [changes](CHANGELOG.md).
+## Try it in a terminal
+
+| Workflow | Requirements | Use it for |
+| --- | --- | --- |
+| Compact generator | Node.js 22+ | Text, tables and grids in a classic eight-page zine |
+| Local editor | Python 3.9+ and desktop Chrome or Chromium on macOS or Linux | Photos, square formats, spread layouts, posters, booklets and project imports |
+
+Run from the extracted folder. Choose a fresh output directory for each run.
+
+```sh
+node scripts/create.mjs examples/night.json first --read --project
+python3 scripts/browser.py examples/studio.json studio --read --project
+```
+
+Open `print.pdf` for the imposed sheet, `read.pdf` for reading order and `project.zine` for further editing. The [print and folding guide](docs/usage.md) walks through the first print.
+
+## Examples and reference
+
+- [Near / Far](examples/unit.json) shows two unified sections with editable headings, photographs and tables.
+- [Layout patterns](docs/layouts.md) show covers, spreads and square zines.
+- [Local editor guide](docs/browser.md) covers setup, assets and the browser adapter.
+- [Command and JSON reference](docs/interface.md) covers the inputs and output flags.
+- [Verification notes](docs/verification.md), [coverage matrix](docs/coverage.csv) and [changelog](CHANGELOG.md) record what the preview supports.
+- [Architecture and release process](docs/architecture.md) documents packaging and engine updates.
 
 ## Licensing
 
-IBM Plex Sans and Unbounded include their SIL Open Font License notices in [fonts/licenses](fonts/licenses/). The bundled fontkit fork, pdf-lib and QR generator include MIT notices in [vendor/licenses](vendor/licenses/). The supplied project has no separate distribution license for the editor-derived code or Skill. Confirm those rights with the owner before public distribution.
+Bundled fonts carry their [SIL Open Font License notices](fonts/licenses/). Third-party JavaScript notices are in [vendor/licenses](vendor/licenses/). The project code has no separate open-source license.
 
-See the [spread and palette walkthrough](docs/browser.md#design-a-spread).
-
-See [font pairs and four tested covers](docs/typography.md).
-
-See [cover grids, inside pages and native text syntax](docs/layouts.md).
-
-Compact covers use direct lettering by default. [Compare an optional knockout](docs/interface.md#compare-cover-treatments).
-
-[Compare uppercase and ordinary case at the same point size](docs/typography.md#one-line-cover-titles).
-
-[Optional small centred titles for 4, 8, 9 and 16 square photos](docs/layouts.md#small-centred-titles-below-square-photographs).
-
-See [vertical placement, line alignment and four cover proofs](docs/alignment.md).
+[10 Minute Zine website](https://10minutezine.com/agents/)
